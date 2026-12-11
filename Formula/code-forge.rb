@@ -1,6 +1,6 @@
 class CodeForge < Formula
-  desc "CodeForge CLI - A powerful tool for managing your code workflow"
-  homepage "https://example.com"
+  desc "Forge by Antinomy: AI coding agent CLI for your terminal"
+  homepage "https://antinomy.ai"
   version "v2.14.0"
   
   # Based on the architecture, set the URL
